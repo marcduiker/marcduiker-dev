@@ -13,13 +13,23 @@ If you're interested in learning (visual) creative coding, I can definitely reco
 
 Creative coding is also ideal for educational purposes. It's very rewarding for students to see (or hear) the result of their coding exercises.
 
-## Generative art
-
-I create hand-crafted generative art under the pseudonym of _[_md](https://www.fxhash.xyz/u/_md)_. I mostly use JavaScript with [P5js](https://p5js.org/), a library for creative coding based on Processing.
-
-You can collect my digital art on [fx(hash)](https://www.fxhash.xyz/u/_md).
-
 ## Open source sketches
+
+### Chaotic system
+
+This is an interactive sketch, move the mouse (or touch) to change the level of chaos.
+
+<iframe src="https://openprocessing.org/sketch/2139284/embed/" width="500" height="500"></iframe>
+
+### Bubbles
+
+<iframe src="https://openprocessing.org/sketch/2321318/embed/" width="600" height="500"></iframe>
+
+### Entangled lives
+
+This is an interactive sketch, move the mouse (or touch) to change the length and randomness.
+
+<iframe src="https://openprocessing.org/sketch/2321783/embed/" width="800" height="500"></iframe>
 
 ### Pixels
 
@@ -27,9 +37,6 @@ This is an interactive sketch, move the mouse (or touch) to change the pixel col
 
 <iframe src="https://openprocessing.org/sketch/2137654/embed/" width=800 height=500></iframe>
 
-### Space Debris
-
-<iframe src="https://openprocessing.org/sketch/2121413/embed/" width="800" height="500"></iframe>
 
 ### Perfect Loop
 

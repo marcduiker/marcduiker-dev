@@ -8,12 +8,28 @@ import autoprefixer from 'autoprefixer';
 import cssnano from 'cssnano';
 import fg from 'fast-glob';
 
+// Rewrites root-relative url(/assets/...) to include the path prefix (e.g. for Codeberg Pages),
+// so fonts/icons resolve when the CSS is inlined into <style> or served from /bundle/ in dev.
+// At the domain root (no ELEVENTY_PATH_PREFIX) this is a no-op.
+const pathPrefix = (process.env.ELEVENTY_PATH_PREFIX || '').replace(/^\/|\/$/g, '');
+const prefixCssUrls = () => ({
+  postcssPlugin: 'prefix-css-urls',
+  Declaration(decl) {
+    decl.value = decl.value.replace(
+      /url\((['"]?)\/(assets\/[^)'"]+)\1\)/g,
+      (match, quote, assetPath) => `url(${quote}/${pathPrefix ? `${pathPrefix}/` : ''}${assetPath}${quote})`
+    );
+  }
+});
+prefixCssUrls.postcss = true;
+
 const buildCss = async (inputPath, outputPaths) => {
   const inputContent = await fs.readFile(inputPath, 'utf-8');
 
   const result = await postcss([
     postcssImportExtGlob,
     postcssImport,
+    prefixCssUrls(),
     tailwindcss,
     autoprefixer,
     cssnano
