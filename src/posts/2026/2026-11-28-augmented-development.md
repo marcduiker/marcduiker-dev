@@ -12,7 +12,7 @@ date: 2026-11-28
 
 This post describes how I use Claude Code for work and how it augments *my* work processes. I struggled managing the many coding agents I had running on my machine. I would lose track of their work, and it felt very inefficient. To solve this, I deliberately did not look for yet another tool to install. I'm sure there are *many* other ways to achieve what I'm currently doing. I wanted something simple and customizable. I hope this post can be beneficial if you're struggling with (micro)managing your coding agents. It's likely that my work processes are *very* different compared to your processes. So take what works and leave the rest.
 
-> I'm quite ambivalent when it comes to using generative AI. I *do* use it for work a lot these days, generating technical designs & plans and implementing features. It really helps me to do more work in less time. Privately, though, I *don't* use it as much. I have ethical and privacy concerns about using it.
+> I'm quite ambivalent when it comes to using generative AI. I *do* use it for work a lot these days, generating technical designs & plans and implementing features. It really helps me to do more work in less time. Privately, though, I *don't* use it as much. I have ethical and privacy concerns about using it. So this post is entirely hand-written.
 
 ## My development journey over the years
 
