@@ -35,7 +35,7 @@ This is a static website built with [Eleventy (11ty) v3](https://www.11ty.dev/).
 |---|---|---|
 | **Blog articles** | `src/posts/<year>/YYYY-MM-DD-slug.md` | One Markdown file per article, grouped into year folders. Frontmatter: `title`, `description`, `date`. Defaults (`layout: post`, `tags: posts`, permalink `/articles/<slugified-title>/`) come from `src/posts/posts.json`. |
 | **Standalone pages** | `src/pages/*.njk` and `*.md` | e.g. `about.njk`, `blog.njk` (articles index, paginated), `index.njk` (home), `generative-art.md`, `pixel-art.njk`, `legal.md`, `privacy.md`, `styleguide.njk`. |
-| **Generative art gallery** | data: `src/_data/generativeart.json` · images: `src/assets/images/generativeart/` | Each entry has `name`, `link` (fxhash), `filename`. |
+| **Generative art gallery** | data: `src/_data/generativeart.json` · images: `src/assets/images/generativeart/` | Each entry has `name`, `link`, `filename`. |
 | **Pixel art gallery** | data: `src/_data/pixelart.json` · images: `src/assets/images/pixelart/` | Each entry has `name`, `description`, `filename`. |
 | **About page images** | data: `src/_data/about.json` · images: `src/assets/images/about/` | Prose for the About page is inline in `src/pages/about.njk`. |
 | **Blog images** | `src/assets/images/blog/<year>/` (plus `blog/common/`) | Referenced from posts via the `{% image %}` shortcode. |
